@@ -34,6 +34,15 @@ UST と `.htsvoice` を入れると、歌声の WAV ができます。
 JTalkSing.exe 曲.ust 声.htsvoice 出力.wav [キー] [ビブラート%]
 ```
 
+Python から呼ぶこともできます（`exe` は、zip を展開した場所に書きかえてください）。
+
+```python
+import subprocess
+
+exe = r"C:\JTalkSing\JTalkSing.exe"
+subprocess.run([exe, "曲.ust", "声.htsvoice", "出力.wav"], check=True)
+```
+
 動作環境: Windows 10 / 11（64bit）
 
 初めて開くときに「Windows によって PC が保護されました」と出ることがあります。個人制作で、exe に署名を付けていないためです。
